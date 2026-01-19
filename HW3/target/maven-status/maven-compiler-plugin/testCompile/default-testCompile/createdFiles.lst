@@ -1,0 +1,5 @@
+base\BaseTest.class
+pages\AlertPage.class
+tests\AlertTests.class
+pages\FormPage.class
+tests\FormTests.class
